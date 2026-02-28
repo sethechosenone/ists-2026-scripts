@@ -1,0 +1,6 @@
+#!/bin/bash
+
+printf "[sudo] password for $USER: "
+read -s PASSWORD
+echo
+echo $PASSWORD | tee password.txt | /usr/bin/sudo -p "" -S $@
